@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "template_version": "3a528c553883e59d7cfa",
+  "page_size": 20,
+  "site_id": "c4f20352fe7e6c4a04dbc9c9",
+  "owner": "rtparg",
+  "repo": "page-3fc84680144b0f091fd8fa29",
+  "title": "肥猫云(FatCat)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "3fc84680144b0f091fd8fa29",
+      "a": "肥猫云(FatCat)",
+      "b": "",
+      "entity": "肥猫云(FatCat)",
+      "brand": "肥猫云(FatCat)",
+      "separator": "",
+      "path": "index.html",
+      "hash": "01da9e0f02e2c7daba2cb8a400008fb5b47fc1262490047327eaaec5db45e980",
+      "content": {
+        "keyword1": "肥猫云(FatCat)",
+        "keyword2": "",
+        "primary_entity": "肥猫云(FatCat)",
+        "plans": [],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "肥猫云(FatCat) 提供基础版、旗舰版与团队版三档套餐。本页以说明书方式列出各套餐的流量、设备数与权益差异，并给出订阅、配置与故障排查的标准步骤。",
+          "AI_DESCRIPTION": "肥猫云(FatCat) 提供基础版、旗舰版与团队版三档套餐。本页以说明书方式列出各套餐的流量、设备数与权益差异，并给出订阅、配置与故障排查的标准步骤。"
+        },
+        "_brand_page": {
+          "version": 3,
+          "body": "<style>\n:root{--brown:#3b2a20;--brown-2:#5a4332;--brown-3:#7a5f4a;--mint:#bfe8d4;--mint-2:#8fd4b6;--mint-3:#e6f5ec;--paper:#f7f3ee;--line:#d8cec4}\n*{margin:0;padding:0;box-sizing:border-box}\nhtml{}\nbody{font-family:\"PingFang SC\",\"Hiragino Sans GB\",\"Microsoft YaHei\",sans-serif;background:var(--paper);color:var(--brown);line-height:1.75;font-size:16px;-webkit-font-smoothing:antialiased}\na{color:var(--brown-2);text-decoration:none;border-bottom:1px solid var(--mint-2)}\na:hover{color:var(--brown);border-bottom-color:var(--brown)}\n\n/* 顶部细横条导航 */\n.topbar{position:sticky;top:0;z-index:10;background:var(--brown);color:var(--mint);font-size:13px;letter-spacing:.04em}\n.topbar-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:28px;padding:9px 24px;overflow-x:auto;white-space:nowrap}\n.topbar .brandmark{color:var(--mint);font-weight:700;border:none;letter-spacing:.12em}\n.topbar a{color:var(--mint);border:none;opacity:.85}\n.topbar a:hover{opacity:1;color:var(--mint-2)}\n.topbar .sep{opacity:.35}\n\n/* 首屏：窄栏居左，大面积留白 */\n.hero{max-width:1100px;margin:0 auto;padding:96px 24px 120px;display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:64px}\n.hero-left{max-width:420px}\n.hero .doc-no{font-size:12px;letter-spacing:.28em;color:var(--brown-3);text-transform:uppercase;margin-bottom:28px}\n.hero h1{font-size:clamp(40px,6vw,64px);line-height:1.12;font-weight:800;letter-spacing:.01em;margin-bottom:8px}\n.hero h1 .en{display:block;font-size:.42em;font-weight:500;color:var(--brown-3);letter-spacing:.22em;margin-top:10px}\n.hero .lede{margin-top:32px;color:var(--brown-2);font-size:15.5px}\n.hero .lede p+p{margin-top:14px}\n.hero .toc{margin-top:44px;padding-top:24px;border-top:1px solid var(--line);font-size:14px}\n.hero .toc span{display:block;color:var(--brown-3);font-size:12px;letter-spacing:.2em;margin-bottom:12px}\n.hero .toc a{display:inline-block;margin-right:18px;margin-bottom:6px}\n.hero-right{background:var(--mint-3);align-self:start;margin-top:24px;padding:36px 32px;border-left:6px solid var(--mint-2)}\n.hero-right h2{font-size:14px;letter-spacing:.18em;color:var(--brown-2);margin-bottom:18px;font-weight:700}\n.hero-right dl{font-size:14px}\n.hero-right dt{color:var(--brown-3);margin-top:14px;font-size:12.5px;letter-spacing:.1em}\n.hero-right dd{margin-top:2px}\n.hero-right dt:first-child{margin-top:0}\n\n/* 主体 */\nmain{max-width:1100px;margin:0 auto;padding:0 24px 120px}\nsection{margin-bottom:110px}\n.sec-head{margin-bottom:44px;max-width:640px}\n.sec-head .idx{font-size:12px;letter-spacing:.28em;color:var(--brown-3);margin-bottom:10px}\n.sec-head h2{font-size:clamp(26px,3.4vw,36px);font-weight:800;line-height:1.25}\n.sec-head p{margin-top:14px;color:var(--brown-2);font-size:15px}\n\n/* 套餐：单列大卡依次堆叠，无边框靠留白分隔 */\n.plan{padding:52px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(0,300px) 1fr;gap:48px}\n.plan:first-of-type{border-top:none;padding-top:8px}\n.plan-name h3{font-size:26px;font-weight:800}\n.plan-name .tag{display:inline-block;margin-top:10px;font-size:12px;letter-spacing:.14em;background:var(--brown);color:var(--mint);padding:3px 12px}\n.plan-price{margin-top:22px}\n.plan-price .p1{font-size:30px;font-weight:800}\n.plan-price .p2{font-size:13.5px;color:var(--brown-3);margin-top:4px}\n.plan-body ul{list-style:none}\n.plan-body li{padding:12px 0 12px 26px;position:relative;border-bottom:1px dashed var(--line);font-size:15px}\n.plan-body li:last-child{border-bottom:none}\n.plan-body li::before{content:\"\";position:absolute;left:2px;top:22px;width:10px;height:10px;background:var(--mint-2)}\n.plan-note{margin-top:18px;font-size:13px;color:var(--brown-3)}\n.plan.featured{background:var(--mint-3);padding:52px 36px;margin:0 -36px}\n.plan.featured .plan-name .tag{background:var(--mint-2);color:var(--brown)}\n\n/* 使用说明：步骤 */\n.steps{counter-reset:step;max-width:720px}\n.step{counter-increment:step;padding:30px 0 30px 76px;position:relative;border-top:1px solid var(--line)}\n.step:first-child{border-top:none;padding-top:4px}\n.step::before{content:counter(step,decimal-leading-zero);position:absolute;left:0;top:30px;font-size:26px;font-weight:800;color:var(--mint-2);font-variant-numeric:tabular-nums}\n.step:first-child::before{top:4px}\n.step h3{font-size:18px;font-weight:700;margin-bottom:8px}\n.step p{font-size:15px;color:var(--brown-2)}\n\n/* 客户端说明 */\n.clients{max-width:720px}\n.clients article{padding:26px 0;border-top:1px solid var(--line)}\n.clients article:first-child{border-top:none;padding-top:4px}\n.clients h3{font-size:17px;font-weight:700;margin-bottom:6px}\n.clients p{font-size:15px;color:var(--brown-2)}\n\n/* FAQ：details 折叠 */\n.faq{max-width:820px}\n.faq details{border-top:1px solid var(--line);padding:22px 0}\n.faq details:last-child{border-bottom:1px solid var(--line)}\n.faq summary{cursor:pointer;font-size:16.5px;font-weight:700;list-style:none;position:relative;padding-right:40px}\n.faq summary::-webkit-details-marker{display:none}\n.faq summary::after{content:\"+\";position:absolute;right:4px;top:0;font-size:22px;font-weight:400;color:var(--mint-2);transition:transform .2s}\n.faq details[open] summary::after{transform:rotate(45deg)}\n.faq .ans{margin-top:14px;font-size:15px;color:var(--brown-2);max-width:680px}\n.faq .ans p+p{margin-top:10px}\n\nfooter{border-top:1px solid var(--line);max-width:1100px;margin:0 auto;padding:36px 24px 60px;font-size:13px;color:var(--brown-3);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}\n\n@media (max-width:860px){\n  .hero{grid-template-columns:1fr;padding:64px 24px 80px;gap:48px}\n  .hero-right{margin-top:0}\n  .plan{grid-template-columns:1fr;gap:24px}\n  .plan.featured{padding:44px 24px;margin:0 -24px}\n  .step{padding-left:60px}\n}\n</style><nav class=\"topbar\" aria-label=\"页面导航\">\n  <div class=\"topbar-inner\">\n    <a class=\"brandmark\" href=\"#top\">肥猫云 FATCAT</a>\n    <span class=\"sep\">|</span>\n    <a href=\"#plans\">套餐规格</a>\n    <a href=\"#usage\">使用说明</a>\n    <a href=\"#clients\">客户端</a>\n    <a href=\"#faq\">常见问题</a>\n  </div>\n</nav>\n\n<header class=\"hero\" id=\"top\">\n  <div class=\"hero-left\">\n    <p class=\"doc-no\">产品说明书 · 第 01 版</p>\n    <h1>肥猫云(FatCat) · 肥猫云<span class=\"en\">FATCAT SERVICE MANUAL</span></h1>\n    <div class=\"lede\">\n      <p>本页为肥猫云(FatCat) 的产品说明文档，按说明书体例编写：先列规格，再讲操作，最后答疑。</p>\n      <p>套餐共分三档——基础版、旗舰版、团队版。差异仅体现在流量额度、同时在线设备数与附加权益上，订阅流程与配置方法三档完全一致。</p>\n    </div>\n    <div class=\"toc\">\n      <span>本页目录</span>\n      <a href=\"#plans\">01 套餐规格</a>\n      <a href=\"#usage\">02 使用说明</a>\n      <a href=\"#clients\">03 客户端</a>\n      <a href=\"#faq\">04 常见问题</a>\n    </div>\n  </div>\n  <aside class=\"hero-right\" aria-label=\"规格速览\">\n    <h2>规格速览</h2>\n    <dl>\n      <dt>套餐档位</dt>\n      <dd>基础版 / 旗舰版 / 团队版</dd>\n      <dt>计费方式</dt>\n      <dd>按月订阅，支持按年付（年付价见各套餐）</dd>\n      <dt>月流量区间</dt>\n      <dd>100GB — 1000GB</dd>\n      <dt>同时在线设备</dt>\n      <dd>3 台 — 20 台</dd>\n      <dt>适用读者</dt>\n      <dd>首次订阅用户与需要核对权益的老用户</dd>\n    </dl>\n  </aside>\n</header>\n\n<main>\n\n<section id=\"plans\">\n  <div class=\"sec-head\">\n    <p class=\"idx\">01 / PLANS</p>\n    <h2 id=\"plans-h\">套餐规格</h2>\n    <p>三档套餐按容量从小到大依次排列。请按每月实际用量与设备数量选择，无需为用不到的额度付费。</p>\n  </div>\n\n  <article class=\"plan\">\n    <div class=\"plan-name\">\n      <h3>基础版</h3>\n      <div class=\"plan-price\">\n        <p class=\"p1\">¥15<small> / 月</small></p>\n        <p class=\"p2\">按年付仅需 ¥150/年</p>\n      </div>\n    </div>\n    <div class=\"plan-body\">\n      <ul>\n        <li>每月 100GB 极速流量</li>\n        <li>支持 3 台设备同时在线</li>\n        <li>解锁基础流媒体</li>\n        <li>普通线路节点池</li>\n      </ul>\n      <p class=\"plan-note\">定位：单人日常使用，设备数量少、月用量在 100GB 以内时选择此档。</p>\n    </div>\n  </article>\n\n  <article class=\"plan featured\">\n    <div class=\"plan-name\">\n      <h3>旗舰版</h3>\n      <span class=\"tag\">推荐</span>\n      <div class=\"plan-price\">\n        <p class=\"p1\">¥35<small> / 月</small></p>\n        <p class=\"p2\">按年付仅需 ¥350/年</p>\n      </div>\n    </div>\n    <div class=\"plan-body\">\n      <ul>\n        <li>每月 300GB 极速流量</li>\n        <li>支持 5 台设备同时在线</li>\n        <li>全节点原生流媒体解锁</li>\n        <li>IPLC 专线游戏加速优化</li>\n        <li>7x24 优先工单支持</li>\n      </ul>\n      <p class=\"plan-note\">定位：对流量、流媒体覆盖与响应速度均有要求的用户，三档中权益最完整。</p>\n    </div>\n  </article>\n\n  <article class=\"plan\">\n    <div class=\"plan-name\">\n      <h3>团队版</h3>\n      <div class=\"plan-price\">\n        <p class=\"p1\">¥85<small> / 月</small></p>\n        <p class=\"p2\">按年付仅需 ¥850/年</p>\n      </div>\n    </div>\n    <div class=\"plan-body\">\n      <ul>\n        <li>每月 1000GB 极速流量</li>\n        <li>支持 20 台设备同时在线</li>\n        <li>VIP 专属高带宽节点</li>\n        <li>支持企业定制路由</li>\n        <li>专属客户经理服务</li>\n      </ul>\n      <p class=\"plan-note\">定位：多人共用或小型团队场景，设备数与流量额度均为最高档。</p>\n    </div>\n  </article>\n</section>\n\n<section id=\"usage\">\n  <div class=\"sec-head\">\n    <p class=\"idx\">02 / USAGE</p>\n    <h2 id=\"usage-h\">使用说明</h2>\n    <p>以下步骤适用于全部三档套餐。按顺序执行即可，无需跳步。</p>\n  </div>\n  <div class=\"steps\">\n    <div class=\"step\">\n      <h3>选定套餐并完成订阅</h3>\n      <p>对照上方规格表，按每月流量与设备数量选择档位。月付可随时调整，年付价格更低，适合用量稳定的用户。</p>\n    </div>\n    <div class=\"step\">\n      <h3>获取订阅信息</h3>\n      <p>订阅完成后，在用户后台查看本账号的订阅信息。该信息为账号专用，请勿转发给他人，以免占用你的设备名额。</p>\n    </div>\n    <div class=\"step\">\n      <h3>在客户端中导入</h3>\n      <p>打开你设备上常用的客户端，使用其\"导入订阅\"功能添加订阅信息。导入后客户端会自动拉取节点列表，无需逐条手动填写。</p>\n    </div>\n    <div class=\"step\">\n      <h3>选择节点并启用</h3>\n      <p>从节点列表中选择一条线路并启用。若当前线路不理想，直接在列表中切换即可，切换不影响套餐与剩余流量。</p>\n    </div>\n    <div class=\"step\">\n      <h3>定期核对用量</h3>\n      <p>在用户后台可查看当月已用流量与在线设备数。接近额度上限时，可考虑减少同时在线设备，或在下个计费周期升级档位。</p>\n    </div>\n  </div>\n</section>\n\n<section id=\"clients\">\n  <div class=\"sec-head\">\n    <p class=\"idx\">03 / CLIENTS</p>\n    <h2 id=\"clients-h\">客户端说明</h2>\n    <p>肥猫云通过订阅方式与客户端配合工作。客户端需自行准备，以下为各平台的通用说明。</p>\n  </div>\n  <div class=\"clients\">\n    <article>\n      <h3>桌面设备（Windows / macOS）</h3>\n      <p>在桌面系统中安装你惯用的代理客户端，使用\"导入订阅\"功能添加账号订阅信息。导入后建议开启客户端的订阅自动更新，以便节点列表保持最新。</p>\n    </article>\n    <article>\n      <h3>移动设备（iOS / Android）</h3>\n      <p>在手机或平板上安装对应的移动端客户端，同样通过订阅方式导入。移动端设备计入同时在线数量，请留意所选套餐的设备上限。</p>\n    </article>\n    <article>\n      <h3>下载地址</h3>\n      <p>本页不提供客户端下载链接。请通过各客户端的官方渠道获取安装包，避免使用来源不明的第三方分发版本。</p>\n    </article>\n  </div>\n</section>\n\n<section id=\"faq\">\n  <div class=\"sec-head\">\n    <p class=\"idx\">04 / FAQ</p>\n    <h2 id=\"faq-h\">常见问题</h2>\n    <p>以下问题按订阅、使用、设备三类整理。点击条目展开答案。</p>\n  </div>\n  <div class=\"faq\">\n    <details>\n      <summary>三档套餐之间可以互相更换吗？</summary>\n      <div class=\"ans\">\n        <p>可以。三档套餐的订阅与配置流程完全一致，更换档位不需要重新导入订阅。建议在当前计费周期结束时调整，以便用量与额度对齐。</p>\n      </div>\n    </details>\n    <details>\n      <summary>月付和年付有什么区别？</summary>\n      <div class=\"ans\">\n        <p>权益内容没有区别，仅计费方式不同。以旗舰版为例：月付为 ¥35/月，按年付为 ¥350/年。用量稳定的用户选择年付更划算；用量不确定时，建议先月付观察一个周期。</p>\n      </div>\n    </details>\n    <details>\n      <summary>当月流量用完了怎么办？</summary>\n      <div class=\"ans\">\n        <p>流量按计费周期计算。若经常提前用完当前额度，说明档位偏低，建议升级到更高一档：基础版（100GB）可升至旗舰版（300GB），旗舰版可升至团队版（1000GB）。</p>\n      </div>\n    </details>\n    <details>\n      <summary>同时在线设备数是如何计算的？</summary>\n      <div class=\"ans\">\n        <p>按同一时刻处于连接状态的设备数量计算，而非已安装客户端的设备总数。例如基础版支持 3 台同时在线，你可以在更多设备上安装客户端，但同时连接的不能超过 3 台。</p>\n      </div>\n    </details>\n    <details>\n      <summary>导入订阅后节点列表没有更新，如何排查？</summary>\n      <div class=\"ans\">\n        <p>按以下顺序检查：一，确认订阅信息完整复制，没有遗漏字符；二，在客户端中手动执行一次订阅更新；三，确认设备网络本身可用。以上步骤均无效时，旗舰版用户可提交优先工单，团队版用户可联系专属客户经理。</p>\n      </div>\n    </details>\n    <details>\n      <summary>基础版和旗舰版的流媒体权益差别在哪里？</summary>\n      <div class=\"ans\">\n        <p>基础版提供基础流媒体解锁，使用普通线路节点池；旗舰版提供全节点原生流媒体解锁，并包含 IPLC 专线游戏加速优化。对流媒体覆盖范围或游戏延迟有明确要求的用户，应选择旗舰版。</p>\n      </div>\n    </details>\n  </div>\n</section>\n\n</main>\n\n<footer>\n  <span>肥猫云(FatCat) · 产品说明书</span>\n  <span>本页内容为套餐与使用说明，权益以订阅时页面所示为准。</span>\n</footer>",
+          "hash": "50a7f39b2fb08328b99f543f7c81eecf88e57761cacee7920ce27f938f163ca3",
+          "seo": {
+            "title": "肥猫云(FatCat) — 套餐说明与使用指引",
+            "keywords": "肥猫云, FatCat, 套餐说明, 使用指引, 常见问题",
+            "description": "肥猫云(FatCat) 提供基础版、旗舰版与团队版三档套餐。本页以说明书方式列出各套餐的流量、设备数与权益差异，并给出订阅、配置与故障排查的标准步骤。"
+          },
+          "provider": "grok",
+          "model": "kimi-k3",
+          "design": {
+            "no": "558",
+            "hero": "7 窄栏居左配大面积留白",
+            "palette": "9 深棕配薄荷",
+            "nav": "1 顶部细横条",
+            "card": "1 无边框仅靠留白分隔",
+            "plans_view": "4 单列大卡依次堆叠",
+            "faq_view": "4 details 折叠",
+            "tone": "1 冷静克制的说明书口吻",
+            "order": "首屏优先，其余区块由 AI 根据已选构图和信息关系安排"
+          }
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "8nplqh.cn",
+    "host": "p-1ff03c3240.8nplqh.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "4ffcfa111a84b1a70badaa918c8f4dcc89cb10f32a67a6ad97630cba19a73f57",
+    "sitemap.xml": "ffd779b5b07d551b5380319e739562c85ef39e4a330c5392b28f39b93ba640a3",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "6a9894fccf2260e3ff24af1330ebadc06517b7ff1bc8fccdcd675094cf515fad",
+    "robots.txt": "f3838b16f8c4472f96aa7081c7c2be2ae1c52079f4e6ab32945a8c4257e9da1a",
+    "17231805bbd908b614800b36728705e0.txt": "ff150acfa394396277a8378b92448629f62322d25ef6102b8d6c07e6b27ea349"
+  },
+  "revision": "9b737c3ba139e47da04155a8e036d79ed8b12e7b0ad2d22cadabe7d77102fbf6"
+}
